@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="IGO Franchise logo">
+  <defs>
+    <linearGradient id="igoInfinity" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#5a9c1f"/>
+      <stop offset="45%" stop-color="#4a9a3d"/>
+      <stop offset="60%" stop-color="#2f8f6a"/>
+      <stop offset="100%" stop-color="#1e78c8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dotted ring accent -->
+  <g fill="none">
+    <circle cx="100" cy="108" r="82" stroke="#5aa524" stroke-width="6" stroke-dasharray="1 13" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="100" cy="108" r="82" stroke="#2f7fc1" stroke-width="6" stroke-dasharray="1 13" stroke-linecap="round" opacity="0.85" transform="rotate(180 100 108)"/>
+  </g>
+
+  <!-- Globe -->
+  <circle cx="92" cy="78" r="38" fill="#4c9a2a"/>
+  <g stroke="#eaf6e0" stroke-width="2.4" fill="none" opacity="0.85">
+    <ellipse cx="92" cy="78" rx="38" ry="15"/>
+    <ellipse cx="92" cy="78" rx="16" ry="38"/>
+    <line x1="54" y1="78" x2="130" y2="78"/>
+  </g>
+  <!-- Sprout -->
+  <path d="M118 46 C126 34 140 32 148 36 C142 46 130 50 120 50 C122 60 122 66 118 72 C112 62 112 52 118 46 Z" fill="#3f8a24"/>
+
+  <!-- Infinity symbol -->
+  <path d="M38 150 C38 130 58 118 76 130 C86 137 92 148 100 148 C108 148 114 137 124 130 C142 118 162 130 162 150 C162 170 142 182 124 170 C114 163 108 152 100 152 C92 152 86 163 76 170 C58 182 38 170 38 150 Z"
+        fill="none" stroke="url(#igoInfinity)" stroke-width="13" stroke-linecap="round"/>
+
+  <!-- Wordmark -->
+  <text x="205" y="92" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="66" fill="#1d5c1f">IGO</text>
+  <text x="205" y="142" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="42" fill="#1a1a1a">Franchise</text>
+  <line x1="205" y1="155" x2="470" y2="155" stroke="#4c9a2a" stroke-width="3"/>
+  <path d="M475 148 C482 141 492 140 497 143 C493 150 485 153 479 153 C480 158 480 161 478 165 C474 160 473 154 475 148 Z" fill="#3f8a24"/>
+
+  <text x="205" y="182" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="21" fill="#3f8a24">Sustainable by Nature.</text>
+  <text x="205" y="207" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="21" fill="#3f8a24">Profitable by Choice.</text>
+</svg>

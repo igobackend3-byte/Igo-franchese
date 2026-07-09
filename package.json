@@ -1,0 +1,13 @@
+{
+  "name": "igo-franchiese",
+  "version": "1.0.0",
+  "description": "Static website for IGO Franchise",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -l 5000",
+    "dev": "npx serve . -l 5000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
